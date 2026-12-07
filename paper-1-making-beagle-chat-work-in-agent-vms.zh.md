@@ -1,5 +1,7 @@
 # 让 Beagle Chat 在个人代理虚拟机里跑起来
 
+![Cover](cover-paper-1.png)
+
 *技术说明 — 2026 年 12 月 6 日*
 
 ## 问题

@@ -1,5 +1,7 @@
 # A Voice Agent That Lives in a VM: Meetings Without a Browser, a Mic, or a Speaker
 
+![Cover](cover-paper-2.png)
+
 *Technical note — December 6, 2026*
 
 ## The problem

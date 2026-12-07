@@ -1,5 +1,7 @@
 # Making Beagle Chat Work Inside Personal-Agent VMs
 
+![Cover](cover-paper-1.png)
+
 *Technical note — December 6, 2026*
 
 ## The problem
